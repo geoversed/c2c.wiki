@@ -1,5 +1,3 @@
-# Terms of Service
-
 ### Introduction
 Welcome to c2c, a Discord bot designed with the aim of reducing the number of apps in your discord server drastically. From 12 to just 5 or 6. By using our app, you agree to these Terms of Service.
 
