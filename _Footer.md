@@ -1,1 +1,1 @@
-This is cool
+c2c is a limited service and is only available for use in a specific subset of servers.
