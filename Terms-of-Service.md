@@ -23,7 +23,7 @@ All content in the app is owned by the collaborators on this repository. You may
 We provide the app "as is" and disclaim all warranties. We are not liable for any damages arising from your use of the app.
 
 ### Governing Law
-These terms are governed by the laws of the [Courts and Tribunals Judiciary](https://www.judiciary.uk/about-the-judiciary/).
+These terms are governed by the laws of the [Courts and Tribunals Judiciary](https://www.judiciary.uk/).
 
 ### Contact Information
 For any questions about these terms, please contact us on our relevant accounts on the platform.
