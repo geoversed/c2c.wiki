@@ -1,5 +1,5 @@
 ### Introduction
-Welcome to c2c, a Discord bot designed with the aim of reducing the number of apps in your discord server drastically. From 12 to just 5 or 6. By using our app, you agree to these Terms of Service.
+Welcome to c2c, a Discord bot designed with the aim of reducing level of app dependency within your server by providing multifunctional tools. By using our app, you agree to these Terms of Service.
 
 ### Acceptance of Terms
 By accessing or using the app, you agree to be bound by these terms. If you do not agree, do not use the app. This bot is mainly focused around an economy system that tracks your data in an economy. You also agree to the bot tracking your command usage. You are freely able to opt out by request, or through the use of the `/resetmydata` command.
